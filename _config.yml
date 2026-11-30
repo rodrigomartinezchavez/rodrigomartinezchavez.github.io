@@ -498,7 +498,7 @@ third_party_libraries:
     version: "7.2.0"
   academicons:
     integrity:
-          css: "sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw="
+      css: "sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw="
     url:
       css: "https://cdn.jsdelivr.net/npm/academicons@{{version}}/css/academicons.min.css"
     version: "1.9.5"
@@ -597,7 +597,7 @@ third_party_libraries:
   mathjax:
     integrity:
       js: "sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI="
-         local:
+    local:
       fonts: "output/chtml/fonts/woff-v2/"
     url:
       fonts: "https://cdn.jsdelivr.net/npm/mathjax@{{version}}/es5/output/chtml/fonts/woff-v2/"
