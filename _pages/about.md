@@ -6,7 +6,7 @@ subtitle: Aerospace Engineering | <a href="https://www.berkeley.edu/">University
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: prof_pic.jpeg
   image_circular: false
   more_info: >
     <p>University of California, Berkeley</p>
