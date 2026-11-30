@@ -13,7 +13,7 @@ profile:
     <p>Berkeley, California, USA</p>
     <p>Originally from Lima, Peru</p>
 
-selected_papers: false
+selected_papers: true
 social: false
 
 announcements:
