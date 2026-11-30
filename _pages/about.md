@@ -2,33 +2,50 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: Aerospace Engineering | <a href="https://www.berkeley.edu/">University of California, Berkeley</a>
 
 profile:
   align: right
   image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
+  image_circular: false
   more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
+    <p>University of California, Berkeley</p>
+    <p>Berkeley, California, USA</p>
+    <p>Originally from Lima, Peru</p>
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+selected_papers: false
+social: false
 
 announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
+  enabled: false
+  scrollable: true
+  limit: 5
 
 latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  enabled: false
+  scrollable: true
+  limit: 3
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+I am an undergraduate Aerospace Engineering student at the University of California, Berkeley, originally from Lima, Peru. My research interests include spacecraft propulsion, planetary exploration, entry, descent, and landing (EDL), autonomous space systems, aerospace structures, scientific instrumentation, and systems engineering.
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+My research and engineering experience spans electric and chemical propulsion, spacecraft instrumentation, mission design, and experimental rocketry through my involvement with the Berkeley Nanotechnology Laboratory, Space Sciences Laboratory (SSL), Space Technologies and Rocketry (STAR), and Intinauta Research Center. I have also contributed to five research papers presented at the International Astronautical Congress (IAC) in 2025 and 2026.
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+Beyond engineering and research, I serve as Vice-Chair of the Research Committee at the AIAA Berkeley Student Branch and am the Founder of Space Connections, a bilingual initiative connecting students across Latin America with opportunities in space science and engineering.
+
+My recognitions include the AIAA Mary W. Jackson Scholarship, AIAA's Rising Stars in Aerospace Program, the SGAC South American Space Leadership Award, the Beca Cometa Scholarship, and the Rodriguez-Pastor Family Scholarship.
+
+My long-term goal is to contribute to international space exploration while helping strengthen Peru's and Latin America's growing aerospace ecosystem through engineering, research, and international collaboration.
+
+### Research Interests
+
+- Spacecraft and electric propulsion
+- Planetary exploration and scientific instrumentation
+- Entry, descent, and landing (EDL)
+- Autonomous space systems
+- Aerospace structures and advanced materials
+- Spacecraft mission design and systems engineering
+
+### Connect with me
+
+[LinkedIn](https://www.linkedin.com/in/rodrigo-martinez-chavez/) · [Google Scholar](https://scholar.google.com/citations?user=mwGPeSgAAAAJ&hl=en) · [GitHub](https://github.com/rodrigomartinezchavez)
