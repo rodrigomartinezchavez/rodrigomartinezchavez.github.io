@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Aerospace Engineering | <a href="https://www.berkeley.edu/">University of California, Berkeley</a>
+subtitle: <a href="https://aero.berkeley.edu/">Aerospace Engineering</a> | <a href="https://www.berkeley.edu/">University of California, Berkeley</a>
 
 profile:
   align: right
